@@ -43,7 +43,7 @@
   "devDependencies": {
     "@eslint/compat": "^1.4.1",
     "@github/local-action": "^6.0.2",
-    "@modelcontextprotocol/sdk": "^1.21.0",
+    "@modelcontextprotocol/sdk": "^1.24.0",
     "@rollup/plugin-commonjs": "^29.0.0",
     "@rollup/plugin-json": "^6.1.0",
     "@rollup/plugin-node-resolve": "^16.0.3",
